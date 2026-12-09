@@ -1,5 +1,183 @@
 [
   {
+    "workflow_run_id": 48003902534,
+    "workflow_name": "Image build lint",
+    "pr_number": null,
+    "pipeline_type": "nightly",
+    "classification": {
+      "classification": "infrastructure",
+      "confidence": "low",
+      "category_detail": "无失败job信息",
+      "evidence": [],
+      "reasoning": "无法获取job详情，默认归类为基础设施问题"
+    },
+    "metadata": {
+      "workflow_run": {
+        "id": 48003902534,
+        "name": "Image build lint",
+        "workflow_id": 225921536,
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-08T06:38:34Z",
+        "completed_at": "2026-12-08T07:21:07Z",
+        "head_sha": "dd163b4987a0e5f11e7ad2aa46cbe18ffad1786b",
+        "head_branch": "main",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48003902534",
+        "triggering_actor": "wangxiyuan"
+      },
+      "pipeline_info": {
+        "pipeline_type": "nightly",
+        "pipeline_type_label": "每日定时",
+        "source": "event_fallback"
+      },
+      "pr": null,
+      "jobs": [
+        {
+          "id": 147265374794,
+          "name": "vllm-ascend lint image build",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-08T07:05:55Z",
+          "completed_at": "2026-12-08T07:21:07Z",
+          "runner_name": "GitHub Actions 1001984966",
+          "runner_group": "GitHub Actions",
+          "steps": [
+            {
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:05:56Z",
+              "completed_at": "2026-12-08T07:05:58Z"
+            },
+            {
+              "name": "Run actions/checkout@v7",
+              "number": 2,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:05:58Z",
+              "completed_at": "2026-12-08T07:06:07Z"
+            },
+            {
+              "name": "Print",
+              "number": 3,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:06:07Z",
+              "completed_at": "2026-12-08T07:06:07Z"
+            },
+            {
+              "name": "Docker meta",
+              "number": 4,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:06:07Z",
+              "completed_at": "2026-12-08T07:06:08Z"
+            },
+            {
+              "name": "Read verified vLLM commit",
+              "number": 5,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:06:08Z",
+              "completed_at": "2026-12-08T07:06:09Z"
+            },
+            {
+              "name": "Build - Set up QEMU",
+              "number": 6,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:06:09Z",
+              "completed_at": "2026-12-08T07:06:17Z"
+            },
+            {
+              "name": "Build - Set up Docker Buildx",
+              "number": 7,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:06:17Z",
+              "completed_at": "2026-12-08T07:06:22Z"
+            },
+            {
+              "name": "Publish - Login to Quay Container Registry",
+              "number": 8,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:06:22Z",
+              "completed_at": "2026-12-08T07:06:24Z"
+            },
+            {
+              "name": "Build and push",
+              "number": 9,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:06:24Z",
+              "completed_at": "2026-12-08T07:20:45Z"
+            },
+            {
+              "name": "Build and push",
+              "number": 10,
+              "status": "completed",
+              "conclusion": "skipped",
+              "started_at": "2026-12-08T07:20:45Z",
+              "completed_at": "2026-12-08T07:20:45Z"
+            },
+            {
+              "name": "Post Build and push",
+              "number": 16,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:20:45Z",
+              "completed_at": "2026-12-08T07:20:47Z"
+            },
+            {
+              "name": "Post Publish - Login to Quay Container Registry",
+              "number": 17,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:20:47Z",
+              "completed_at": "2026-12-08T07:20:47Z"
+            },
+            {
+              "name": "Post Build - Set up Docker Buildx",
+              "number": 18,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:20:47Z",
+              "completed_at": "2026-12-08T07:21:02Z"
+            },
+            {
+              "name": "Post Build - Set up QEMU",
+              "number": 19,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:21:02Z",
+              "completed_at": "2026-12-08T07:21:03Z"
+            },
+            {
+              "name": "Post Run actions/checkout@v7",
+              "number": 20,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:21:03Z",
+              "completed_at": "2026-12-08T07:21:03Z"
+            },
+            {
+              "name": "Complete job",
+              "number": 21,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-08T07:21:03Z",
+              "completed_at": "2026-12-08T07:21:03Z"
+            }
+          ],
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48003902534/job/147265374794"
+        }
+      ],
+      "failed_jobs": []
+    }
+  },
+  {
     "workflow_run_id": 47730922935,
     "workflow_name": "Image build lint",
     "pr_number": null,
@@ -3621,184 +3799,6 @@
             }
           ],
           "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46920482290/job/143600215696"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 46614453616,
-    "workflow_name": "Image build lint",
-    "pr_number": null,
-    "pipeline_type": "nightly",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 46614453616,
-        "name": "Image build lint",
-        "workflow_id": 225921536,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-01T09:14:16Z",
-        "completed_at": "2026-12-01T09:54:22Z",
-        "head_sha": "1e34ac4b916a8d725d0b751efb296cc6d17c50d3",
-        "head_branch": "main",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46614453616",
-        "triggering_actor": "wangxiyuan"
-      },
-      "pipeline_info": {
-        "pipeline_type": "nightly",
-        "pipeline_type_label": "每日定时",
-        "source": "event_fallback"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 142527783251,
-          "name": "vllm-ascend lint image build",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-01T09:41:11Z",
-          "completed_at": "2026-12-01T09:54:21Z",
-          "runner_name": "GitHub Actions 1001932925",
-          "runner_group": "GitHub Actions",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:11Z",
-              "completed_at": "2026-12-01T09:41:15Z"
-            },
-            {
-              "name": "Run actions/checkout@v7",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:15Z",
-              "completed_at": "2026-12-01T09:41:23Z"
-            },
-            {
-              "name": "Print",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:23Z",
-              "completed_at": "2026-12-01T09:41:23Z"
-            },
-            {
-              "name": "Docker meta",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:23Z",
-              "completed_at": "2026-12-01T09:41:24Z"
-            },
-            {
-              "name": "Read verified vLLM commit",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:24Z",
-              "completed_at": "2026-12-01T09:41:24Z"
-            },
-            {
-              "name": "Build - Set up QEMU",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:24Z",
-              "completed_at": "2026-12-01T09:41:31Z"
-            },
-            {
-              "name": "Build - Set up Docker Buildx",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:31Z",
-              "completed_at": "2026-12-01T09:41:37Z"
-            },
-            {
-              "name": "Publish - Login to Quay Container Registry",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:37Z",
-              "completed_at": "2026-12-01T09:41:38Z"
-            },
-            {
-              "name": "Build and push",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:41:38Z",
-              "completed_at": "2026-12-01T09:53:53Z"
-            },
-            {
-              "name": "Build and push",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-01T09:53:53Z",
-              "completed_at": "2026-12-01T09:53:53Z"
-            },
-            {
-              "name": "Post Build and push",
-              "number": 16,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:53:53Z",
-              "completed_at": "2026-12-01T09:53:55Z"
-            },
-            {
-              "name": "Post Publish - Login to Quay Container Registry",
-              "number": 17,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:53:55Z",
-              "completed_at": "2026-12-01T09:53:55Z"
-            },
-            {
-              "name": "Post Build - Set up Docker Buildx",
-              "number": 18,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:53:55Z",
-              "completed_at": "2026-12-01T09:54:18Z"
-            },
-            {
-              "name": "Post Build - Set up QEMU",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:54:18Z",
-              "completed_at": "2026-12-01T09:54:19Z"
-            },
-            {
-              "name": "Post Run actions/checkout@v7",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:54:19Z",
-              "completed_at": "2026-12-01T09:54:19Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-01T09:54:19Z",
-              "completed_at": "2026-12-01T09:54:19Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46614453616/job/142527783251"
         }
       ],
       "failed_jobs": []
