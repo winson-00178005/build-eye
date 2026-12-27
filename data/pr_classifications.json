@@ -1,6 +1,6 @@
 [
   {
-    "workflow_run_id": 52097522432,
+    "workflow_run_id": 52160138574,
     "workflow_name": "Docs link check",
     "pr_number": null,
     "pipeline_type": "pr",
@@ -13,16 +13,514 @@
     },
     "metadata": {
       "workflow_run": {
-        "id": 52097522432,
+        "id": 52160138574,
         "name": "Docs link check",
         "workflow_id": 264532256,
         "status": "completed",
         "conclusion": "action_required",
-        "started_at": "2026-12-27T10:51:17Z",
-        "completed_at": "2026-12-27T10:51:17Z",
-        "head_sha": "e05fdb16bf22e86ef0627e6da7a814687e173f87",
+        "started_at": "2026-12-27T19:31:19Z",
+        "completed_at": "2026-12-27T19:31:19Z",
+        "head_sha": "6ea24a69e5a5ff90c264d06c6fbb4bcda77104c0",
+        "head_branch": "perf/fp32-small-k",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52160138574",
+        "triggering_actor": "butahlecoq"
+      },
+      "pipeline_info": {
+        "pipeline_type": "pr",
+        "pipeline_type_label": "PR 流水线",
+        "source": "event_pr"
+      },
+      "pr": null,
+      "jobs": [],
+      "failed_jobs": []
+    }
+  },
+  {
+    "workflow_run_id": 52152589002,
+    "workflow_name": "Docs link check",
+    "pr_number": null,
+    "pipeline_type": "pr",
+    "classification": {
+      "classification": "infrastructure",
+      "confidence": "low",
+      "category_detail": "无失败job信息",
+      "evidence": [],
+      "reasoning": "无法获取job详情，默认归类为基础设施问题"
+    },
+    "metadata": {
+      "workflow_run": {
+        "id": 52152589002,
+        "name": "Docs link check",
+        "workflow_id": 264532256,
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-27T18:29:09Z",
+        "completed_at": "2026-12-27T18:30:11Z",
+        "head_sha": "50bf2425169f53cf7ce6513950fa24a16d569304",
+        "head_branch": "feat/eplb-hccl-sync-pacing",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52152589002",
+        "triggering_actor": "bupt-lxc"
+      },
+      "pipeline_info": {
+        "pipeline_type": "pr",
+        "pipeline_type_label": "PR 流水线",
+        "source": "event_pr"
+      },
+      "pr": null,
+      "jobs": [
+        {
+          "id": 161266749357,
+          "name": "Markdown link check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-27T18:29:19Z",
+          "completed_at": "2026-12-27T18:30:11Z",
+          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-9dncc",
+          "runner_group": "Default",
+          "steps": [
+            {
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:21Z",
+              "completed_at": "2026-12-27T18:29:27Z"
+            },
+            {
+              "name": "Initialize containers",
+              "number": 2,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:27Z",
+              "completed_at": "2026-12-27T18:29:36Z"
+            },
+            {
+              "name": "Install checkout runtime",
+              "number": 3,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:36Z",
+              "completed_at": "2026-12-27T18:29:44Z"
+            },
+            {
+              "name": "Checkout vllm-project/vllm-ascend repo",
+              "number": 4,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:44Z",
+              "completed_at": "2026-12-27T18:29:50Z"
+            },
+            {
+              "name": "Collect changed files",
+              "number": 5,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:50Z",
+              "completed_at": "2026-12-27T18:29:52Z"
+            },
+            {
+              "name": "Install checker dependencies",
+              "number": 6,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:52Z",
+              "completed_at": "2026-12-27T18:29:57Z"
+            },
+            {
+              "name": "Prepare link check",
+              "number": 7,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:57Z",
+              "completed_at": "2026-12-27T18:29:59Z"
+            },
+            {
+              "name": "Check network links",
+              "number": 8,
+              "status": "completed",
+              "conclusion": "skipped",
+              "started_at": "2026-12-27T18:29:59Z",
+              "completed_at": "2026-12-27T18:29:59Z"
+            },
+            {
+              "name": "Reconcile results",
+              "number": 9,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:59Z",
+              "completed_at": "2026-12-27T18:30:00Z"
+            },
+            {
+              "name": "Upload linkcheck reports",
+              "number": 10,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:30:00Z",
+              "completed_at": "2026-12-27T18:30:04Z"
+            },
+            {
+              "name": "Post Checkout vllm-project/vllm-ascend repo",
+              "number": 19,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:30:04Z",
+              "completed_at": "2026-12-27T18:30:05Z"
+            },
+            {
+              "name": "Stop containers",
+              "number": 20,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:30:05Z",
+              "completed_at": "2026-12-27T18:30:06Z"
+            },
+            {
+              "name": "Complete job",
+              "number": 21,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:30:06Z",
+              "completed_at": "2026-12-27T18:30:06Z"
+            }
+          ],
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52152589002/job/161266749357"
+        }
+      ],
+      "failed_jobs": []
+    }
+  },
+  {
+    "workflow_run_id": 52152584265,
+    "workflow_name": "Docs link check",
+    "pr_number": null,
+    "pipeline_type": "pr",
+    "classification": {
+      "classification": "infrastructure",
+      "confidence": "low",
+      "category_detail": "无失败job信息",
+      "evidence": [],
+      "reasoning": "无法获取job详情，默认归类为基础设施问题"
+    },
+    "metadata": {
+      "workflow_run": {
+        "id": 52152584265,
+        "name": "Docs link check",
+        "workflow_id": 264532256,
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-27T18:29:07Z",
+        "completed_at": "2026-12-27T18:30:08Z",
+        "head_sha": "c2403727c61e7b5b9faa93f6b4cbf3add22f7a77",
+        "head_branch": "feat/eplb-hccl-communicator",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52152584265",
+        "triggering_actor": "bupt-lxc"
+      },
+      "pipeline_info": {
+        "pipeline_type": "pr",
+        "pipeline_type_label": "PR 流水线",
+        "source": "event_pr"
+      },
+      "pr": null,
+      "jobs": [
+        {
+          "id": 161266733893,
+          "name": "Markdown link check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-27T18:29:16Z",
+          "completed_at": "2026-12-27T18:30:07Z",
+          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-57jxx",
+          "runner_group": "Default",
+          "steps": [
+            {
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:18Z",
+              "completed_at": "2026-12-27T18:29:24Z"
+            },
+            {
+              "name": "Initialize containers",
+              "number": 2,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:24Z",
+              "completed_at": "2026-12-27T18:29:33Z"
+            },
+            {
+              "name": "Install checkout runtime",
+              "number": 3,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:33Z",
+              "completed_at": "2026-12-27T18:29:41Z"
+            },
+            {
+              "name": "Checkout vllm-project/vllm-ascend repo",
+              "number": 4,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:41Z",
+              "completed_at": "2026-12-27T18:29:46Z"
+            },
+            {
+              "name": "Collect changed files",
+              "number": 5,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:46Z",
+              "completed_at": "2026-12-27T18:29:48Z"
+            },
+            {
+              "name": "Install checker dependencies",
+              "number": 6,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:48Z",
+              "completed_at": "2026-12-27T18:29:53Z"
+            },
+            {
+              "name": "Prepare link check",
+              "number": 7,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:53Z",
+              "completed_at": "2026-12-27T18:29:55Z"
+            },
+            {
+              "name": "Check network links",
+              "number": 8,
+              "status": "completed",
+              "conclusion": "skipped",
+              "started_at": "2026-12-27T18:29:55Z",
+              "completed_at": "2026-12-27T18:29:55Z"
+            },
+            {
+              "name": "Reconcile results",
+              "number": 9,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:55Z",
+              "completed_at": "2026-12-27T18:29:57Z"
+            },
+            {
+              "name": "Upload linkcheck reports",
+              "number": 10,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:29:57Z",
+              "completed_at": "2026-12-27T18:30:01Z"
+            },
+            {
+              "name": "Post Checkout vllm-project/vllm-ascend repo",
+              "number": 19,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:30:01Z",
+              "completed_at": "2026-12-27T18:30:02Z"
+            },
+            {
+              "name": "Stop containers",
+              "number": 20,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:30:02Z",
+              "completed_at": "2026-12-27T18:30:03Z"
+            },
+            {
+              "name": "Complete job",
+              "number": 21,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:30:03Z",
+              "completed_at": "2026-12-27T18:30:03Z"
+            }
+          ],
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52152584265/job/161266733893"
+        }
+      ],
+      "failed_jobs": []
+    }
+  },
+  {
+    "workflow_run_id": 52150352784,
+    "workflow_name": "Docs link check",
+    "pr_number": null,
+    "pipeline_type": "pr",
+    "classification": {
+      "classification": "infrastructure",
+      "confidence": "low",
+      "category_detail": "无失败job信息",
+      "evidence": [],
+      "reasoning": "无法获取job详情，默认归类为基础设施问题"
+    },
+    "metadata": {
+      "workflow_run": {
+        "id": 52150352784,
+        "name": "Docs link check",
+        "workflow_id": 264532256,
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-27T18:11:09Z",
+        "completed_at": "2026-12-27T18:12:15Z",
+        "head_sha": "ada8965417d2c7e010c038a54f1c178be5dce3b6",
+        "head_branch": "refactor/mrv2-reuse-core-cache-pages",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52150352784",
+        "triggering_actor": "zhenwenqi2024"
+      },
+      "pipeline_info": {
+        "pipeline_type": "pr",
+        "pipeline_type_label": "PR 流水线",
+        "source": "event_pr"
+      },
+      "pr": null,
+      "jobs": [
+        {
+          "id": 161259589978,
+          "name": "Markdown link check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-27T18:11:20Z",
+          "completed_at": "2026-12-27T18:12:15Z",
+          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-f2lz2",
+          "runner_group": "Default",
+          "steps": [
+            {
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:11:22Z",
+              "completed_at": "2026-12-27T18:11:28Z"
+            },
+            {
+              "name": "Initialize containers",
+              "number": 2,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:11:28Z",
+              "completed_at": "2026-12-27T18:11:37Z"
+            },
+            {
+              "name": "Install checkout runtime",
+              "number": 3,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:11:37Z",
+              "completed_at": "2026-12-27T18:11:45Z"
+            },
+            {
+              "name": "Checkout vllm-project/vllm-ascend repo",
+              "number": 4,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:11:45Z",
+              "completed_at": "2026-12-27T18:11:52Z"
+            },
+            {
+              "name": "Collect changed files",
+              "number": 5,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:11:52Z",
+              "completed_at": "2026-12-27T18:11:55Z"
+            },
+            {
+              "name": "Install checker dependencies",
+              "number": 6,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:11:55Z",
+              "completed_at": "2026-12-27T18:12:00Z"
+            },
+            {
+              "name": "Prepare link check",
+              "number": 7,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:12:00Z",
+              "completed_at": "2026-12-27T18:12:02Z"
+            },
+            {
+              "name": "Check network links",
+              "number": 8,
+              "status": "completed",
+              "conclusion": "skipped",
+              "started_at": "2026-12-27T18:12:02Z",
+              "completed_at": "2026-12-27T18:12:02Z"
+            },
+            {
+              "name": "Reconcile results",
+              "number": 9,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:12:02Z",
+              "completed_at": "2026-12-27T18:12:04Z"
+            },
+            {
+              "name": "Upload linkcheck reports",
+              "number": 10,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:12:04Z",
+              "completed_at": "2026-12-27T18:12:08Z"
+            },
+            {
+              "name": "Post Checkout vllm-project/vllm-ascend repo",
+              "number": 19,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:12:08Z",
+              "completed_at": "2026-12-27T18:12:09Z"
+            },
+            {
+              "name": "Stop containers",
+              "number": 20,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:12:09Z",
+              "completed_at": "2026-12-27T18:12:10Z"
+            },
+            {
+              "name": "Complete job",
+              "number": 21,
+              "status": "completed",
+              "conclusion": "success",
+              "started_at": "2026-12-27T18:12:10Z",
+              "completed_at": "2026-12-27T18:12:10Z"
+            }
+          ],
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52150352784/job/161259589978"
+        }
+      ],
+      "failed_jobs": []
+    }
+  },
+  {
+    "workflow_run_id": 52137172224,
+    "workflow_name": "Docs link check",
+    "pr_number": null,
+    "pipeline_type": "pr",
+    "classification": {
+      "classification": "infrastructure",
+      "confidence": "low",
+      "category_detail": "无失败job信息",
+      "evidence": [],
+      "reasoning": "无法获取job详情，默认归类为基础设施问题"
+    },
+    "metadata": {
+      "workflow_run": {
+        "id": 52137172224,
+        "name": "Docs link check",
+        "workflow_id": 264532256,
+        "status": "completed",
+        "conclusion": "action_required",
+        "started_at": "2026-12-27T16:24:04Z",
+        "completed_at": "2026-12-27T16:24:04Z",
+        "head_sha": "5bf45cdcf63ab1ffbc093574f4d8a25a283fcc79",
         "head_branch": "codex/sleep-aclgraph-inplace",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52097522432",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52137172224",
         "triggering_actor": "romavec"
       },
       "pipeline_info": {
@@ -36,7 +534,7 @@
     }
   },
   {
-    "workflow_run_id": 52097174493,
+    "workflow_run_id": 52134047022,
     "workflow_name": "Docs link check",
     "pr_number": null,
     "pipeline_type": "pr",
@@ -49,325 +547,17 @@
     },
     "metadata": {
       "workflow_run": {
-        "id": 52097174493,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:48:07Z",
-        "completed_at": "2026-12-27T10:49:39Z",
-        "head_sha": "cac789d41bf9ca267bb73c3cd2a304e1785c9dc1",
-        "head_branch": "vllm-ascend-push-p-dcp-pcp-kvoffload-d-hisparse",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52097174493",
-        "triggering_actor": "jiangyinzuo"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161089427463,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:48:21Z",
-          "completed_at": "2026-12-27T10:49:39Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-lwkdm",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:23Z",
-              "completed_at": "2026-12-27T10:48:34Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:34Z",
-              "completed_at": "2026-12-27T10:48:52Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:52Z",
-              "completed_at": "2026-12-27T10:49:03Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:03Z",
-              "completed_at": "2026-12-27T10:49:10Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:10Z",
-              "completed_at": "2026-12-27T10:49:13Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:13Z",
-              "completed_at": "2026-12-27T10:49:19Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:19Z",
-              "completed_at": "2026-12-27T10:49:22Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:22Z",
-              "completed_at": "2026-12-27T10:49:25Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:25Z",
-              "completed_at": "2026-12-27T10:49:27Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:27Z",
-              "completed_at": "2026-12-27T10:49:32Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:32Z",
-              "completed_at": "2026-12-27T10:49:33Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:33Z",
-              "completed_at": "2026-12-27T10:49:34Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:49:34Z",
-              "completed_at": "2026-12-27T10:49:34Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52097174493/job/161089427463"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52097094077,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52097094077,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:47:23Z",
-        "completed_at": "2026-12-27T10:48:41Z",
-        "head_sha": "0d41ff5c3465371636c117c8952178d8ccb4327e",
-        "head_branch": "feat/glm54-r06-parallel",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52097094077",
-        "triggering_actor": "vrooml"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161089171802,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:47:33Z",
-          "completed_at": "2026-12-27T10:48:41Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-l5x24",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:47:35Z",
-              "completed_at": "2026-12-27T10:47:42Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:47:42Z",
-              "completed_at": "2026-12-27T10:47:51Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:47:51Z",
-              "completed_at": "2026-12-27T10:48:00Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:00Z",
-              "completed_at": "2026-12-27T10:48:08Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:08Z",
-              "completed_at": "2026-12-27T10:48:10Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:10Z",
-              "completed_at": "2026-12-27T10:48:17Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:17Z",
-              "completed_at": "2026-12-27T10:48:20Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:20Z",
-              "completed_at": "2026-12-27T10:48:24Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:24Z",
-              "completed_at": "2026-12-27T10:48:26Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:26Z",
-              "completed_at": "2026-12-27T10:48:32Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:32Z",
-              "completed_at": "2026-12-27T10:48:34Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:34Z",
-              "completed_at": "2026-12-27T10:48:35Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:48:35Z",
-              "completed_at": "2026-12-27T10:48:35Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52097094077/job/161089171802"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52096006207,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52096006207,
+        "id": 52134047022,
         "name": "Docs link check",
         "workflow_id": 264532256,
         "status": "completed",
         "conclusion": "action_required",
-        "started_at": "2026-12-27T10:37:30Z",
-        "completed_at": "2026-12-27T10:37:30Z",
-        "head_sha": "f8fca07e46f6563d6995375f2f74111e08cbc85a",
-        "head_branch": "fix/cgroup-omp-threads",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52096006207",
-        "triggering_actor": "zhang-hj01"
+        "started_at": "2026-12-27T15:59:23Z",
+        "completed_at": "2026-12-27T15:59:23Z",
+        "head_sha": "72bf5dca6ef350adfcad3676cbfd41f0d1fdab37",
+        "head_branch": "codex/sleep-aclgraph-inplace",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52134047022",
+        "triggering_actor": "romavec"
       },
       "pipeline_info": {
         "pipeline_type": "pr",
@@ -380,9 +570,9 @@
     }
   },
   {
-    "workflow_run_id": 52095250212,
+    "workflow_run_id": 52133947850,
     "workflow_name": "Docs link check",
-    "pr_number": null,
+    "pr_number": 28856,
     "pipeline_type": "pr",
     "classification": {
       "classification": "infrastructure",
@@ -393,969 +583,17 @@
     },
     "metadata": {
       "workflow_run": {
-        "id": 52095250212,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:30:56Z",
-        "completed_at": "2026-12-27T10:32:11Z",
-        "head_sha": "7a18f2096a77afc91861ac1b2c26e858c7006010",
-        "head_branch": "refactor/mrv2-reuse-core-cache-pages",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52095250212",
-        "triggering_actor": "zhenwenqi2024"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161083223522,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:31:06Z",
-          "completed_at": "2026-12-27T10:32:10Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-cqbpr",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:08Z",
-              "completed_at": "2026-12-27T10:31:13Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:13Z",
-              "completed_at": "2026-12-27T10:31:31Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:31Z",
-              "completed_at": "2026-12-27T10:31:40Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:40Z",
-              "completed_at": "2026-12-27T10:31:46Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:47Z",
-              "completed_at": "2026-12-27T10:31:50Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:50Z",
-              "completed_at": "2026-12-27T10:31:55Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:55Z",
-              "completed_at": "2026-12-27T10:31:57Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:31:57Z",
-              "completed_at": "2026-12-27T10:31:57Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:57Z",
-              "completed_at": "2026-12-27T10:31:58Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:31:58Z",
-              "completed_at": "2026-12-27T10:32:03Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:32:03Z",
-              "completed_at": "2026-12-27T10:32:04Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:32:04Z",
-              "completed_at": "2026-12-27T10:32:05Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:32:05Z",
-              "completed_at": "2026-12-27T10:32:05Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52095250212/job/161083223522"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52094840658,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52094840658,
+        "id": 52133947850,
         "name": "Docs link check",
         "workflow_id": 264532256,
         "status": "completed",
         "conclusion": "action_required",
-        "started_at": "2026-12-27T10:27:17Z",
-        "completed_at": "2026-12-27T10:27:17Z",
-        "head_sha": "78ec4081e90b1e9fae8eb8c98f8f3c4ed83e0b14",
-        "head_branch": "fix/cgroup-omp-threads",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52094840658",
-        "triggering_actor": "zhang-hj01"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52094697428,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52094697428,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:25:59Z",
-        "completed_at": "2026-12-27T10:27:05Z",
-        "head_sha": "4fb83012fca3158abc796ef73adbbaeb29087e89",
-        "head_branch": "refactor/mrv2-reuse-core-cache-pages",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52094697428",
-        "triggering_actor": "zhenwenqi2024"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161081414322,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:26:08Z",
-          "completed_at": "2026-12-27T10:27:04Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-dqk9v",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:10Z",
-              "completed_at": "2026-12-27T10:26:16Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:16Z",
-              "completed_at": "2026-12-27T10:26:25Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:25Z",
-              "completed_at": "2026-12-27T10:26:33Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:33Z",
-              "completed_at": "2026-12-27T10:26:41Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:41Z",
-              "completed_at": "2026-12-27T10:26:45Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:45Z",
-              "completed_at": "2026-12-27T10:26:50Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:50Z",
-              "completed_at": "2026-12-27T10:26:52Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:26:52Z",
-              "completed_at": "2026-12-27T10:26:52Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:52Z",
-              "completed_at": "2026-12-27T10:26:53Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:53Z",
-              "completed_at": "2026-12-27T10:26:57Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:57Z",
-              "completed_at": "2026-12-27T10:26:59Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:59Z",
-              "completed_at": "2026-12-27T10:26:59Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:26:59Z",
-              "completed_at": "2026-12-27T10:26:59Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52094697428/job/161081414322"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52093560757,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52093560757,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:16:08Z",
-        "completed_at": "2026-12-27T10:17:23Z",
-        "head_sha": "b7dad9680e237793a727009b20586180a7910c15",
-        "head_branch": "refactor/mrv2-reuse-core-cache-pages",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52093560757",
-        "triggering_actor": "zhenwenqi2024"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161077754623,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:16:18Z",
-          "completed_at": "2026-12-27T10:17:22Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-zxtw9",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:16:21Z",
-              "completed_at": "2026-12-27T10:16:26Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:16:26Z",
-              "completed_at": "2026-12-27T10:16:35Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:16:35Z",
-              "completed_at": "2026-12-27T10:16:45Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:16:45Z",
-              "completed_at": "2026-12-27T10:16:54Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:16:54Z",
-              "completed_at": "2026-12-27T10:16:58Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:16:58Z",
-              "completed_at": "2026-12-27T10:17:05Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:17:05Z",
-              "completed_at": "2026-12-27T10:17:07Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:17:07Z",
-              "completed_at": "2026-12-27T10:17:07Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:17:07Z",
-              "completed_at": "2026-12-27T10:17:09Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:17:09Z",
-              "completed_at": "2026-12-27T10:17:14Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:17:14Z",
-              "completed_at": "2026-12-27T10:17:16Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:17:16Z",
-              "completed_at": "2026-12-27T10:17:17Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:17:17Z",
-              "completed_at": "2026-12-27T10:17:17Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52093560757/job/161077754623"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52093086175,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52093086175,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:11:59Z",
-        "completed_at": "2026-12-27T10:15:16Z",
-        "head_sha": "db80fc08b49932af1eb212c21c3fede3d23dd12f",
-        "head_branch": "docs/dsv41-a2-draft-graph",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52093086175",
-        "triggering_actor": "hansonchenmin"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161076252805,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:12:17Z",
-          "completed_at": "2026-12-27T10:15:15Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-nrdkz",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:12:19Z",
-              "completed_at": "2026-12-27T10:12:29Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:12:29Z",
-              "completed_at": "2026-12-27T10:12:47Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:12:47Z",
-              "completed_at": "2026-12-27T10:12:56Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:12:56Z",
-              "completed_at": "2026-12-27T10:13:02Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:13:02Z",
-              "completed_at": "2026-12-27T10:13:04Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:13:04Z",
-              "completed_at": "2026-12-27T10:13:22Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:13:22Z",
-              "completed_at": "2026-12-27T10:14:57Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:14:57Z",
-              "completed_at": "2026-12-27T10:15:03Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:15:03Z",
-              "completed_at": "2026-12-27T10:15:04Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:15:04Z",
-              "completed_at": "2026-12-27T10:15:09Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:15:09Z",
-              "completed_at": "2026-12-27T10:15:10Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:15:10Z",
-              "completed_at": "2026-12-27T10:15:11Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:15:11Z",
-              "completed_at": "2026-12-27T10:15:11Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52093086175/job/161076252805"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52093043797,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52093043797,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "cancelled",
-        "started_at": "2026-12-27T10:11:37Z",
-        "completed_at": "2026-12-27T10:12:06Z",
-        "head_sha": "db80fc08b49932af1eb212c21c3fede3d23dd12f",
-        "head_branch": "docs/dsv41-a2-draft-graph",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52093043797",
-        "triggering_actor": "hansonchenmin"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161076072483,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "cancelled",
-          "started_at": "2026-12-27T10:11:46Z",
-          "completed_at": "2026-12-27T10:12:06Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-lc95c",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:48Z",
-              "completed_at": "2026-12-27T10:11:54Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "failure",
-              "started_at": "2026-12-27T10:11:54Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:00Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:12:00Z",
-              "completed_at": "2026-12-27T10:12:01Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:12:01Z",
-              "completed_at": "2026-12-27T10:12:01Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52093043797/job/161076072483"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52092951313,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52092951313,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:10:51Z",
-        "completed_at": "2026-12-27T10:12:00Z",
-        "head_sha": "a415765ea67270d2386ea0137d8a0905f6314fee",
-        "head_branch": "refactor/mrv2-reuse-core-cache-pages",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52092951313",
-        "triggering_actor": "zhenwenqi2024"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161075780166,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:11:01Z",
-          "completed_at": "2026-12-27T10:12:00Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-p9g8g",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:03Z",
-              "completed_at": "2026-12-27T10:11:09Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:09Z",
-              "completed_at": "2026-12-27T10:11:19Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:19Z",
-              "completed_at": "2026-12-27T10:11:28Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:28Z",
-              "completed_at": "2026-12-27T10:11:35Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:35Z",
-              "completed_at": "2026-12-27T10:11:39Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:39Z",
-              "completed_at": "2026-12-27T10:11:45Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:45Z",
-              "completed_at": "2026-12-27T10:11:47Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:11:47Z",
-              "completed_at": "2026-12-27T10:11:47Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:47Z",
-              "completed_at": "2026-12-27T10:11:48Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:48Z",
-              "completed_at": "2026-12-27T10:11:52Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:52Z",
-              "completed_at": "2026-12-27T10:11:54Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:54Z",
-              "completed_at": "2026-12-27T10:11:55Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:11:55Z",
-              "completed_at": "2026-12-27T10:11:55Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52092951313/job/161075780166"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52091994028,
-    "workflow_name": "Docs link check",
-    "pr_number": 28818,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52091994028,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:02:39Z",
-        "completed_at": "2026-12-27T10:03:43Z",
-        "head_sha": "89e507ef33d2298b82fe2124c45e8e9ff9c1446a",
-        "head_branch": "feat/qwen35-gate-dynamic-quant",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091994028",
-        "triggering_actor": "MaybeChz"
+        "started_at": "2026-12-27T15:58:31Z",
+        "completed_at": "2026-12-27T15:58:31Z",
+        "head_sha": "acaf321c647e46d8284623c0699ac2b8c4503cdf",
+        "head_branch": "docs/qwen35-a2-pd-27912",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52133947850",
+        "triggering_actor": "FrankGonzalez07"
       },
       "pipeline_info": {
         "pipeline_type": "pr",
@@ -1363,139 +601,21 @@
         "source": "event_pr"
       },
       "pr": {
-        "number": 28818,
-        "title": "[Performance][Qwen3.5] Fuse full attention output gating and per-token INT8 quantization",
-        "author": "MaybeChz",
+        "number": 28856,
+        "title": "[Doc] Fix Qwen3.5-397B-A17B A2 PD guide prefix-caching flag and obsolete env vars",
+        "author": "FrankGonzalez07",
         "merged_at": null,
         "merge_commit_sha": null,
         "url": "",
         "base_ref": "main",
         "head_ref": ""
       },
-      "jobs": [
-        {
-          "id": 161072692360,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:02:49Z",
-          "completed_at": "2026-12-27T10:03:42Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-5z6mk",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:02:51Z",
-              "completed_at": "2026-12-27T10:02:56Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:02:56Z",
-              "completed_at": "2026-12-27T10:03:06Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:06Z",
-              "completed_at": "2026-12-27T10:03:14Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:14Z",
-              "completed_at": "2026-12-27T10:03:19Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:19Z",
-              "completed_at": "2026-12-27T10:03:21Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:21Z",
-              "completed_at": "2026-12-27T10:03:26Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:26Z",
-              "completed_at": "2026-12-27T10:03:28Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:28Z",
-              "completed_at": "2026-12-27T10:03:31Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:31Z",
-              "completed_at": "2026-12-27T10:03:32Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:32Z",
-              "completed_at": "2026-12-27T10:03:36Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:36Z",
-              "completed_at": "2026-12-27T10:03:37Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:37Z",
-              "completed_at": "2026-12-27T10:03:38Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:38Z",
-              "completed_at": "2026-12-27T10:03:38Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091994028/job/161072692360"
-        }
-      ],
+      "jobs": [],
       "failed_jobs": []
     }
   },
   {
-    "workflow_run_id": 52091975706,
+    "workflow_run_id": 52133099209,
     "workflow_name": "Docs link check",
     "pr_number": null,
     "pipeline_type": "pr",
@@ -1508,325 +628,17 @@
     },
     "metadata": {
       "workflow_run": {
-        "id": 52091975706,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T10:02:30Z",
-        "completed_at": "2026-12-27T10:03:35Z",
-        "head_sha": "ba625c6f8ed82446685d6902e42e806e417ba0c5",
-        "head_branch": "refactor/mrv2-reuse-core-cache-pages",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091975706",
-        "triggering_actor": "zhenwenqi2024"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161072632826,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T10:02:39Z",
-          "completed_at": "2026-12-27T10:03:35Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-hj4tf",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:02:41Z",
-              "completed_at": "2026-12-27T10:02:47Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:02:47Z",
-              "completed_at": "2026-12-27T10:02:56Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:02:56Z",
-              "completed_at": "2026-12-27T10:03:05Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:05Z",
-              "completed_at": "2026-12-27T10:03:13Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:13Z",
-              "completed_at": "2026-12-27T10:03:16Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:16Z",
-              "completed_at": "2026-12-27T10:03:21Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:21Z",
-              "completed_at": "2026-12-27T10:03:23Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T10:03:23Z",
-              "completed_at": "2026-12-27T10:03:23Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:23Z",
-              "completed_at": "2026-12-27T10:03:24Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:24Z",
-              "completed_at": "2026-12-27T10:03:28Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:28Z",
-              "completed_at": "2026-12-27T10:03:30Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:30Z",
-              "completed_at": "2026-12-27T10:03:30Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T10:03:30Z",
-              "completed_at": "2026-12-27T10:03:30Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091975706/job/161072632826"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52091520568,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52091520568,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "success",
-        "started_at": "2026-12-27T09:58:40Z",
-        "completed_at": "2026-12-27T10:00:00Z",
-        "head_sha": "5bd38c9e7ffbdf706d9503902aac45d958073b8d",
-        "head_branch": "perf/qfa-int8-direct-output",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091520568",
-        "triggering_actor": "MaybeChz"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161071251460,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "success",
-          "started_at": "2026-12-27T09:58:55Z",
-          "completed_at": "2026-12-27T09:59:59Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-vlwk9",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:58:57Z",
-              "completed_at": "2026-12-27T09:59:04Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:04Z",
-              "completed_at": "2026-12-27T09:59:13Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:13Z",
-              "completed_at": "2026-12-27T09:59:28Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:28Z",
-              "completed_at": "2026-12-27T09:59:35Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:35Z",
-              "completed_at": "2026-12-27T09:59:37Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:37Z",
-              "completed_at": "2026-12-27T09:59:42Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:42Z",
-              "completed_at": "2026-12-27T09:59:44Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:44Z",
-              "completed_at": "2026-12-27T09:59:47Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:47Z",
-              "completed_at": "2026-12-27T09:59:48Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:48Z",
-              "completed_at": "2026-12-27T09:59:52Z"
-            },
-            {
-              "name": "Post Checkout vllm-project/vllm-ascend repo",
-              "number": 19,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:52Z",
-              "completed_at": "2026-12-27T09:59:54Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:54Z",
-              "completed_at": "2026-12-27T09:59:54Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:59:54Z",
-              "completed_at": "2026-12-27T09:59:54Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091520568/job/161071251460"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52091514514,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52091514514,
+        "id": 52133099209,
         "name": "Docs link check",
         "workflow_id": 264532256,
         "status": "completed",
         "conclusion": "action_required",
-        "started_at": "2026-12-27T09:58:36Z",
-        "completed_at": "2026-12-27T09:58:36Z",
-        "head_sha": "71329e571405c42fe1b212b1193eb9c7a5a88c46",
-        "head_branch": "perf/inkling2-moe-fused-swiglu-w8a8",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091514514",
-        "triggering_actor": "zabr1314"
+        "started_at": "2026-12-27T15:51:24Z",
+        "completed_at": "2026-12-27T15:51:24Z",
+        "head_sha": "83b3202459357244346c8213a568e85dab6241f0",
+        "head_branch": "codex/sleep-aclgraph-inplace",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52133099209",
+        "triggering_actor": "romavec"
       },
       "pipeline_info": {
         "pipeline_type": "pr",
@@ -1839,7 +651,7 @@
     }
   },
   {
-    "workflow_run_id": 52091474673,
+    "workflow_run_id": 52131936310,
     "workflow_name": "Docs link check",
     "pr_number": null,
     "pipeline_type": "pr",
@@ -1852,163 +664,17 @@
     },
     "metadata": {
       "workflow_run": {
-        "id": 52091474673,
-        "name": "Docs link check",
-        "workflow_id": 264532256,
-        "status": "completed",
-        "conclusion": "cancelled",
-        "started_at": "2026-12-27T09:58:14Z",
-        "completed_at": "2026-12-27T09:58:46Z",
-        "head_sha": "04fe7092a774ff2a568c101b3dd9ee9c43c4a0b9",
-        "head_branch": "perf/qfa-int8-direct-output",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091474673",
-        "triggering_actor": "MaybeChz"
-      },
-      "pipeline_info": {
-        "pipeline_type": "pr",
-        "pipeline_type_label": "PR 流水线",
-        "source": "event_pr"
-      },
-      "pr": null,
-      "jobs": [
-        {
-          "id": 161071068756,
-          "name": "Markdown link check",
-          "status": "completed",
-          "conclusion": "cancelled",
-          "started_at": "2026-12-27T09:58:23Z",
-          "completed_at": "2026-12-27T09:58:46Z",
-          "runner_name": "linux-amd64-cpu-2-hk-4t5qw-runner-8tmls",
-          "runner_group": "Default",
-          "steps": [
-            {
-              "name": "Set up job",
-              "number": 1,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:58:25Z",
-              "completed_at": "2026-12-27T09:58:32Z"
-            },
-            {
-              "name": "Initialize containers",
-              "number": 2,
-              "status": "completed",
-              "conclusion": "failure",
-              "started_at": "2026-12-27T09:58:32Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Install checkout runtime",
-              "number": 3,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Checkout vllm-project/vllm-ascend repo",
-              "number": 4,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Collect changed files",
-              "number": 5,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Install checker dependencies",
-              "number": 6,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Prepare link check",
-              "number": 7,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Check network links",
-              "number": 8,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Reconcile results",
-              "number": 9,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Upload linkcheck reports",
-              "number": 10,
-              "status": "completed",
-              "conclusion": "skipped",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Stop containers",
-              "number": 20,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            },
-            {
-              "name": "Complete job",
-              "number": 21,
-              "status": "completed",
-              "conclusion": "success",
-              "started_at": "2026-12-27T09:58:41Z",
-              "completed_at": "2026-12-27T09:58:41Z"
-            }
-          ],
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091474673/job/161071068756"
-        }
-      ],
-      "failed_jobs": []
-    }
-  },
-  {
-    "workflow_run_id": 52091416951,
-    "workflow_name": "Docs link check",
-    "pr_number": null,
-    "pipeline_type": "pr",
-    "classification": {
-      "classification": "infrastructure",
-      "confidence": "low",
-      "category_detail": "无失败job信息",
-      "evidence": [],
-      "reasoning": "无法获取job详情，默认归类为基础设施问题"
-    },
-    "metadata": {
-      "workflow_run": {
-        "id": 52091416951,
+        "id": 52131936310,
         "name": "Docs link check",
         "workflow_id": 264532256,
         "status": "completed",
         "conclusion": "action_required",
-        "started_at": "2026-12-27T09:57:41Z",
-        "completed_at": "2026-12-27T09:57:41Z",
-        "head_sha": "dec026d26fca245f9abf0246ac64fe203087c5a7",
-        "head_branch": "perf/inkling2-moe-fused-swiglu-w8a8",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091416951",
-        "triggering_actor": "zabr1314"
+        "started_at": "2026-12-27T15:41:55Z",
+        "completed_at": "2026-12-27T15:41:55Z",
+        "head_sha": "81363892e7479561cf1d957c50f4fc5614adfaec",
+        "head_branch": "codex/sleep-aclgraph-inplace",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52131936310",
+        "triggering_actor": "romavec"
       },
       "pipeline_info": {
         "pipeline_type": "pr",
@@ -2021,7 +687,7 @@
     }
   },
   {
-    "workflow_run_id": 52091412203,
+    "workflow_run_id": 52131873624,
     "workflow_name": "Docs link check",
     "pr_number": null,
     "pipeline_type": "pr",
@@ -2034,17 +700,17 @@
     },
     "metadata": {
       "workflow_run": {
-        "id": 52091412203,
+        "id": 52131873624,
         "name": "Docs link check",
         "workflow_id": 264532256,
         "status": "completed",
         "conclusion": "action_required",
-        "started_at": "2026-12-27T09:57:38Z",
-        "completed_at": "2026-12-27T09:57:38Z",
-        "head_sha": "016507ede1a8b45041a552731bdb9e2ec53b28c1",
-        "head_branch": "fix/cgroup-omp-threads",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52091412203",
-        "triggering_actor": "zhang-hj01"
+        "started_at": "2026-12-27T15:41:25Z",
+        "completed_at": "2026-12-27T15:41:25Z",
+        "head_sha": "dbf0f06f3d1e82ba2e2c02d0f3e958a36b4c76ed",
+        "head_branch": "codex/sleep-aclgraph-inplace",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52131873624",
+        "triggering_actor": "romavec"
       },
       "pipeline_info": {
         "pipeline_type": "pr",
